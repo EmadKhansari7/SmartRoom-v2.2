@@ -1,0 +1,48 @@
+﻿# Arduino IDE
+*.ino.preprocessed
+*.ino.cpp
+*.ino.elf
+*.ino.hex
+*.ino.eep
+*.ino.with_bootloader.hex
+*.ino.with_bootloader.bin
+*.ino.partitions.bin
+*.ino.bootloader.bin
+build/
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.exe
+*.dll
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*.so
+*.o
+*.a
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup
+*.bak
+*.old
+*.orig
+
+# Compiled
+*.o
+*.a
+*.so
+*.dll
+*.exe
