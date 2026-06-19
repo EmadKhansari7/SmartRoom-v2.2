@@ -125,7 +125,7 @@ Features:
 
 | Overview | Internal Wiring |
 |----------|-----------------|
-| ![Overview](images/overview.jpg) | ![Internal Wiring](images/internal_wiring.jpg) |
+| ![Overview](images/hardware_overview.jpg) | ![Internal Wiring](images/internal_wiring.jpg) |
 
 | Components | Back Wiring |
 |------------|-------------|
